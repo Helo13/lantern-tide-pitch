@@ -1,0 +1,4 @@
+Name: Lantern Tide
+Hook: You are the last lighthouse keeper on a drowning coast, and the sea itself is the boss.
+Core loop: In the first 30 seconds you light the lamp, spot a wreck in the fog, and choose which ship to save — the other one sinks.
+Why replay: Every storm reshuffles the coast, the wrecks, and the ships' stories, so no two nights end the same.
